@@ -901,7 +901,7 @@ function poller_edit() : void {
 
 	$form_buttons = [];
 
-	if ($poller['id'] > 1) {
+	if (cacti_sizeof($poller) && $poller['id'] > 1) {
 		$form_buttons[] = [
 			'id'     => 'delete',
 			'value'  => __esc('Delete'),

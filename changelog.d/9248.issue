@@ -1,0 +1,1 @@
+Guard the poller form buttons so a new data collector form renders without an undefined array key warning
